@@ -1,79 +1,252 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SupportStaffJapan Media Hub — 取扱説明書</title><link rel="stylesheet" href="manual.css"><script src="manual.js" defer></script></head><body id="top"><div class="guide-toolbar"><label for="guide-language">Language / 言語</label><select id="guide-language"><option value="auto">自動 / Automatic</option><option value="ja">日本語</option><option value="en">English</option></select></div><div id="guide-body" lang="ja"><a class="skip" href="#content">本文へ移動</a><header><div class="brand">SupportStaffJapan Media Hub</div><div class="guide-heading"><h1>取扱説明書</h1></div><p class="subtitle">選曲・試聴から、常設BGMの作成、Second Lifeの土地への登録まで。</p><nav><a href="#start">土地でBGMを流すまで</a> <a href="#trouble">困ったとき</a> <a href="#owner-setup">オーナーが最初に行う設定</a></nav></header><main id="content"><details class="toc" open><summary>目次</summary><h3>スタッフの操作</h3><ol><li><a href="#start">土地でBGMを流すまで</a></li><li><a href="#files">曲やフォルダーを整理する</a></li><li><a href="#settings">自分の設定をPCに保存する</a></li><li><a href="#trouble">困ったとき</a></li></ol><h3 class="owner-badge">オーナーのみ</h3><p><a href="#owner-setup">オーナーが最初に行う設定</a></p></details>
-<section id="start"><h2>土地でBGMを流すまで</h2>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SupportStaffJapan Media Hub — 取扱説明書</title>
+<link rel="stylesheet" href="manual.css">
+<script src="manual.js" defer></script>
+<style>
+th[scope=row]{min-width:8rem;background:transparent}
+th,td,code{overflow-wrap:anywhere}
+.subtitle{max-width:78ch}
+@media(max-width:600px){th[scope=row]{min-width:6rem}}
+</style>
+</head>
+<body id="top">
+<div class="guide-toolbar">
+<label for="guide-language">Language / 言語</label>
+<select id="guide-language">
+<option value="auto">自動 / Automatic</option>
+<option value="ja">日本語</option>
+<option value="en">English</option>
+</select>
+</div>
+<div id="guide-body" lang="ja">
+<a class="skip" href="#content">本文へ移動</a>
+<header>
+<div class="brand">SupportStaffJapan Media Hub</div>
+<div class="guide-heading"><h1>取扱説明書</h1></div>
+<p class="subtitle">Second Lifeの土地で常設BGMを流すには、Google Driveの曲を1本のMP3にまとめ、<strong>「結合済みMP3」の「音楽URLをコピー」</strong>で取得したURLを土地に登録します。すでに同じフォルダーで作ったBGMを更新する場合は、手順2から5までで曲を入れ替えられます。</p>
+<nav><a href="#start">土地でBGMを流すまで</a> <a href="#trouble">困ったとき</a> <a href="#owner-setup">オーナーの初回設定と変更</a></nav>
+</header>
+<main id="content">
+<details class="toc" open><summary>目次</summary>
+<h3>スタッフの操作</h3>
+<ol><li><a href="#start">土地でBGMを流すまで</a></li><li><a href="#order">曲順の決め方</a></li><li><a href="#files">曲やフォルダーを整理する</a></li><li><a href="#settings">再生設定をPCに保存・復元する</a></li><li><a href="#viewer">試聴・試写ページを使う</a></li><li><a href="#trouble">困ったとき</a></li></ol>
+<h3 class="owner-badge">オーナーのみ</h3>
+<ol><li><a href="#owner-setup">オーナーの初回設定と変更</a></li><li><a href="#monitor">視聴URLの変更通知と稼働監視</a></li></ol></details>
+<section id="start">
+<h2>土地でBGMを流すまで</h2>
 <ol>
-<li><strong>ログインする。</strong> 「Googleでログイン」を押し、指定グループに所属するアカウントを選びます。自分専用のブラウザーでログイン状態を保持したいときは、先に「このブラウザーで本人確認を7日間保持する」にチェックを入れます。</li>
-<li><strong>曲のあるフォルダーを選ぶ。</strong> 「フォルダー・ファイル管理」を開きます。ツリーの三角を押すと下の階層が開きます。使いたいフォルダーにチェックを入れます。「常設BGMの選曲・試聴」に表示されるのは、そのフォルダー直下のMP3です。子フォルダーの曲を使うときは、その子フォルダーを選びます。</li>
-<li><strong>試聴して選ぶ。</strong> 「常設BGMの選曲・試聴」で曲名の横の「試聴」を押すと、その曲を手元で聴けます。試聴だけなら土地で流れているBGMは変わりません。使いたい曲名にチェックを入れます。</li>
-<li><strong>曲数と順番を決める。</strong> 「曲数」で使用する曲の数、「曲間」で曲と曲の間の無音を5～10秒から選びます。「並び」は、登録した順に流す「登録順」、矢印で並べ替える「手動順」、同じ曲を重複させない「シャッフル（重複なし）」から選びます。シャッフルをやり直すには「もう一度シャッフル」を押します。各曲の「送出順」で仕上がりの順番を確認できます。</li>
-<li><strong>配信用MP3を作る。</strong> 「この曲順で配信用MP3を生成・更新」を押し、保存が終わるまで画面を開いておきます。「結合済みMP3」にファイルとURLが表示されます。保存先は「BGM送出用」フォルダーの「配信用.mp3」です。</li>
-<li><strong>土地に登録する。</strong> 「結合済みMP3」の「音楽URLをコピー」を押します。土地の設定を変更できる方がSecond Life Viewerで対象の土地情報を開き、<strong>土地の音楽URL欄</strong>に貼り付けます。土地の音楽をオンにして、現地で再生を確認してください。リンクを知っている人はこのMP3を再生できます。</li>
+<li><strong>ログインする。</strong> 「このブラウザーで本人確認を7日間保持する」は最初からオンです。共用PCではチェックを外し、「Googleでログイン」を押します。指定のGoogleグループに所属するアカウントで本人確認し、元のタブに戻ります。確認画面が開かないときは「Googleの確認画面を開く」を押します。</li>
+<li><strong>曲のあるフォルダーを開く。</strong> 「フォルダー・ファイル管理」を開き、「フォルダー」の ▸ で階層を展開します。曲が入ったフォルダーにチェックを入れ、画面上部の「常設BGMの選曲・試聴」で「選択中のフォルダー」を確認します。表示される曲は直下のMP3だけです。</li>
+<li><strong>試聴して候補を絞る。</strong> 「試聴」は手元だけで再生されます。「常設BGMの選曲・試聴」で使う曲にチェックを入れ、不要な曲のチェックを外します。初回は有効な曲が、生成後に開き直したときは前回使用した曲のうち現存するものが選択されています。</li>
+<li><strong>曲数と曲順を確定する。</strong> 「曲数」にチェックした数以下の正の整数を入れ、「曲間」を5～10秒から選びます。「並び」を決め、各曲の「送出順」を確認します。<strong>番号が付いた曲だけ</strong>がMP3に入ります。</li>
+<li><strong>配信用MP3を保存する。</strong> 「この曲順で配信用MP3を生成・更新」を押します。変換と保存の間はフォルダーを切り替えず、画面を開いたままにします。「○曲を1本のMP3にしました。」と表示されたら、「結合済みMP3」で保存結果を確認します。</li>
+<li><strong>土地に登録する。</strong> 「音楽URLをコピー」を押します。コピーができない場合は、選択された「Viewerの土地の音楽URL」を手動でコピーします。土地の設定権限がある方が、Second Life Viewerの土地情報で<strong>音楽URL欄</strong>に貼り付け、土地の音楽をオンにして現地で再生を確認します。</li>
 </ol>
-<p><strong>次に曲を入れ替えるとき</strong>は、選曲からやり直し、同じ配信用MP3を「生成・更新」します。曲をチェックしただけでは送出内容は変わりません。再生成すると同じ音楽URLの内容が更新されます。</p>
-<a class="back" href="#top">先頭へ戻る</a></section>
-<section id="files"><h2>曲やフォルダーを整理する</h2>
-<p>「フォルダー・ファイル管理」で作業します。操作前に選択中のフォルダー名を確認してください。</p>
-<table>
-<thead>
-<tr>
-<th>やりたいこと</th>
-<th>操作</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>サブフォルダーを作る</td>
-<td>親フォルダーを選び、「新しいフォルダー名」を入力して「フォルダーを作成」を押します。</td>
-</tr>
-<tr>
-<td>曲を追加する</td>
-<td>保存先を選び、「MP3・MP4」でPC上のファイルを選んで「アップロード」を押します。常設BGMの選曲に使える形式はMP3です。</td>
-</tr>
-<tr>
-<td>コピー・移動する</td>
-<td>対象ファイルにチェックを入れ、「ファイルをコピー」または「ファイルを移動」を押します。ツリーで行き先を選び、確定します。</td>
-</tr>
-<tr>
-<td>削除する</td>
-<td>対象ファイルまたはサブフォルダーにチェックを入れ、名前を確認して「削除」を押します。削除した項目はDriveのゴミ箱に移ります。</td>
-</tr>
-<tr>
-<td>表示を更新する</td>
-<td>「一覧を再読込」を押します。Driveの内容を管理表にも反映し直すには「Spreadsheetに再同期」を押します。</td>
-</tr>
-</tbody>
-</table>
-<a class="back" href="#top">先頭へ戻る</a></section>
-<section id="settings"><h2>自分の設定をPCに保存する</h2>
-<p>「再生設定」を開き、「設定JSONをPCに保存」を押します。次回は同じアカウントで「PCの設定JSONを読み込む」から保存したファイルを選びます。保存されるのはフォルダーの選択と再生設定です。利用を終えるときは「ログアウト」を押します。</p>
-<a class="back" href="#top">先頭へ戻る</a></section>
-<section id="trouble"><h2>困ったとき</h2>
+<aside><strong>同じ土地の曲を更新する場合</strong>　元の素材フォルダーを選び、曲を変更して再生成します。保存先はそのフォルダー内の「BGM送出用／配信用.mp3」です。同じファイルを更新するのでURLは変わりません。このURLを使うすべての土地に変更が及びます。別の素材フォルダーで生成した場合は、新しい音楽URLを土地に登録してください。リンクを知っている人は配信用MP3を再生できます。</aside>
+<a class="back" href="#top">先頭へ戻る</a>
+</section>
+<section id="order">
+<h2>曲順の決め方</h2>
 <ul>
-<li><strong>「メディアの置き場が未設定」と出る</strong>　オーナーが「フォルダー設定（ROOT）」を保存してから、一覧を再読込してください。</li>
-<li><strong>曲が選曲一覧に出ない</strong>　選択中のフォルダー名とファイル形式を確認してください。サブフォルダー内の曲は、そのサブフォルダーを選ぶと表示されます。</li>
-<li><strong>「保存済みの配信用MP3はありません」と出る</strong>　曲を選んで「この曲順で配信用MP3を生成・更新」を押し、保存完了を確認してください。</li>
-<li><strong>Viewerで音が出ない</strong>　「音楽URLをコピー」で取得したURLが土地の音楽欄に入っているか、Viewerの土地音楽がオンかを確認してください。Viewerによって再生結果が異なる場合があります。</li>
+<li><strong>登録順</strong>　チェックした曲を登録順に並べ、指定した曲数まで使います。</li>
+<li><strong>手動順</strong>　「送出順」が付いた曲を「↑」「↓」で入れ替えます。曲のチェック、曲数、並びを変更すると順番が組み直されるため、矢印での調整は最後に行います。</li>
+<li><strong>シャッフル（重複なし）</strong>　候補から重複なしで指定曲数を選びます。「もう一度シャッフル」を押すと、選ばれる曲や順番が変わります。</li>
 </ul>
-<a class="back" href="#top">先頭へ戻る</a></section>
-<section id="owner-setup"><h2>オーナーが最初に行う設定</h2>
+<p>たとえば、候補が10曲で「曲数」が6なら、「送出順 1」から「送出順 6」までの6曲を結合します。残りの4曲はチェックが付いていても入りません。試聴や選曲だけでは保存済みのMP3は変わりません。</p>
+<a class="back" href="#top">先頭へ戻る</a>
+</section>
+<section id="files">
+<h2>曲やフォルダーを整理する</h2>
+<p>「フォルダー・ファイル管理」のツリーで作業先を選び、「一覧を再読込」の横に表示されるパスを確認します。内容一覧のチェックはファイル操作用です。BGMに使う曲は「常設BGMの選曲・試聴」で選びます。</p>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">操作</th><th scope="col">手順</th></tr></thead><tbody>
+<tr><th scope="row">フォルダーを作成</th><td>親フォルダーを選び、「新しいフォルダー名」を入力して「フォルダーを作成」を押します。</td></tr>
+<tr><th scope="row">アップロード</th><td>保存先を選び、「MP3・MP4」で空でないファイルを1つ以上選んで「アップロード」を押します。MP4は管理できますが、常設BGMには使えません。</td></tr>
+<tr><th scope="row">コピー・移動</th><td>内容一覧でファイルだけを選び、「ファイルをコピー」または「ファイルを移動」を押します。行き先にチェックを入れ、「コピー」または「移動」で確定します。移動先には元と異なるフォルダーを指定します。</td></tr>
+<tr><th scope="row">削除</th><td>ファイルやサブフォルダーを選び、「削除」を押して対象名を確認します。フォルダーは中身ごとDriveのゴミ箱へ移ります。</td></tr>
+<tr><th scope="row">表示・管理表の更新</th><td>「一覧を再読込」で表示を更新します。選択したフォルダーの内容を管理表に反映し直すには「Spreadsheetに再同期」を押します。</td></tr>
+</tbody></table></div>
+<p>作成やアップロードの欄は書き込み可能なフォルダーで表示されます。複数選択時は全項目に許可された操作だけが使えます。途中で失敗した場合は完了件数と対象名を確認し、残りの項目を処理してください。</p>
+<a class="back" href="#top">先頭へ戻る</a>
+</section>
+<section id="settings">
+<h2>再生設定をPCに保存・復元する</h2>
+<ol>
+<li>「再生設定」→「設定JSONをPCに保存」を押します。選択中のフォルダー情報と、アカウントの再生順・繰り返し設定が保存されます。</li>
+<li>同じアカウントでログインし、ほかの処理が終わってから「PCの設定JSONを読み込む」で保存したJSON（32 KB以下）を選びます。ROOTが変わった場合や元のフォルダーを開けない場合は、現在のフォルダー選択が維持されます。</li>
+<li>作業が終わったら「ログアウト」を押します。</li>
+</ol>
+<p>設定JSONには、音源・動画、ログイン情報、常設BGMの選曲・手動の曲順・曲間は含まれません。前回生成した曲と並びは素材フォルダーごとに記録されます。曲間は生成前に毎回確認してください。</p>
+<a class="back" href="#top">先頭へ戻る</a>
+</section>
+<section id="viewer">
+<h2>試聴・試写ページを使う</h2>
+<p>視聴URL（末尾が <code>/exec?view=viewer</code>）を開くと、配信中のリストにあるMP3・MP4を再生できます。自動で始まらないときは「再生」を押します。曲名を押すとその項目から再生し、2件以上あるときは「次へ」で進めます。</p>
+<p>「配信中のリストはありません。」は、視聴ページに再生対象がないことを示します。土地用MP3の保存状況は「結合済みMP3」で確認してください。土地の音楽URL欄には「音楽URLをコピー」で取得したURLを使います。</p>
+<a class="back" href="#top">先頭へ戻る</a>
+</section>
+<section id="trouble">
+<h2>困ったとき</h2>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">状況</th><th scope="col">対処</th></tr></thead><tbody>
+<tr><th scope="row">メディアの置き場が未設定</th><td>オーナーに「フォルダー設定（ROOT）」の保存を依頼し、設定後に画面を開き直します。</td></tr>
+<tr><th scope="row">曲が出ない・送出専用と表示される</th><td>ツリーで元のMP3がある階層を選びます。「BGM送出用」は生成結果を確認する場所です。</td></tr>
+<tr><th scope="row">生成ボタンが押せない</th><td>一覧の読み込みが完了したら、チェック数と「曲数」を確認します。チェックした曲の数を超えていないか、1曲以上に「送出順」が付いているかを確認してください。</td></tr>
+<tr><th scope="row">「保存済みの配信用MP3はありません。」</th><td>選択中の素材フォルダーで新しく生成するか、前回使用したフォルダーを選びます。</td></tr>
+<tr><th scope="row">Driveへの保存許可を求められた</th><td>公開担当者に連絡してください。「GoogleでDriveへの保存を許可する」が表示された場合は、公開に使ったアカウントで許可し、元の画面で再度生成します。</td></tr>
+<tr><th scope="row">他のメンバーが更新した・音源が変更された</th><td>「一覧を再読込」を押します。古い選曲が残る場合は画面を開き直し、曲と送出順を確認してから再生成します。</td></tr>
+<tr><th scope="row">土地で音が出ない</th><td>「配信用.mp3 をGoogle Driveで開く」で音源を確認します。土地の音楽URL欄と「Viewerの土地の音楽URL」が一致し、土地の音楽がオンになっているか確認します。再生結果はViewerによって異なる場合があります。</td></tr>
+</tbody></table></div>
+<a class="back" href="#top">先頭へ戻る</a>
+</section>
+<section id="owner-setup" class="owner-only"><span class="owner-label">オーナーのみ</span>
+<h2>オーナーの初回設定と変更</h2>
+<h3>Googleログイン設定</h3>
+<ol>
+<li>初回はログイン画面の「オーナ初回設定」の横にある「設定」を押します。登録後はログインして「オーナー設定」→「Googleログイン設定」を開きます。</li>
+<li>「URLをコピー」で戻り先URL（末尾が <code>/exec?mediaLogin=google</code>）をコピーします。「Google Auth Platform：OAuthクライアントを開く」から対象のウェブクライアントを開き、「承認済みのリダイレクトURI」に登録して保存します。</li>
+<li>そのクライアントのJSON（32 KB以内）を選び、「初回設定を保存」または「再設定を保存」を押します。「共有・認証設定を確認」だけではJSONは保存されません。再設定すると現在のログインは無効になります。設定画面を閉じてGoogleでログインし直します。</li>
+</ol>
+<h3>フォルダー設定（ROOT）</h3>
+<ol>
+<li>「オーナー設定」→「フォルダー設定（ROOT）」を開きます。「マイドライブ」「共有フォルダー」「共有ドライブ」から、内容の参照とファイルの作成ができる専用フォルダーを選びます。ドライブ全体は指定できません。</li>
+<li>必要に応じて作成先を選び、「新しいフォルダー名」を入力して「フォルダーを作成」を押します。選択名を確認して「このフォルダーを保存」を押します。変更時は確認画面が出ます。</li>
+<li>「保存済みROOTのフォルダー・ファイル管理を開く」で中身を確認します。このROOT配下がメンバーの作業範囲です。</li>
+</ol>
+<a class="back" href="#top">先頭へ戻る</a>
+</section>
+<section id="monitor" class="owner-only"><span class="owner-label">オーナーのみ</span>
+<h2>視聴URLの変更通知と稼働監視</h2>
+<p>いずれも視聴ページが対象です。土地用MP3の更新や実際の音声再生は監視しません。2つの機能は別々に設定します。</p>
+<h3>視聴URLが変わったときの通知</h3>
+<p>公開中のMedia Hubで「オーナー設定」→「視聴URLの変更通知」→「通知を有効にする」を押します。公開に使ったアカウントには通知先グループのオーナー権限が必要です。5分ごとにURLを比較し、変更時に旧URLと新URLを <code>ssj-sl-data-manager@googlegroups.com</code> とそのグループのオーナーへ送ります。停止は同じ画面の「通知を停止」です。</p>
+<h3>指定した視聴ページの稼働監視</h3>
+<ol>
+<li>公開担当者がApps Scriptの <code>ViewerUrlMonitor.gs</code> で <code>VIEWER_MONITOR.viewerUrl</code> を確認します。監視先は固定です。公開URLを変えたときは監視先も確認してください。</li>
+<li>通知先グループのオーナー一覧を取得できるアカウントで <code>installViewerUrlMonitor</code> を一度実行し、必要な権限を承認します。「トリガー」で <code>checkViewerUrl</code> を確認します。同じアカウントで既存のトリガーが見つかれば、重複作成されません。</li>
+<li>5分ごとにログインせずにアクセスし、HTTP 200と所定のページタイトルを確認します。2回連続で失敗すると <code>ssj-datamanager@googlegroups.com</code> とそのグループのオーナーへ通知します。同じ障害の間は送信済みの宛先への再送を抑え、正常に戻ると記録をリセットします。</li>
+</ol>
+<p>「通知を停止」で止まるのはURL変更通知だけです。稼働監視を停止する場合は、設定したアカウントでApps Scriptの「トリガー」から <code>checkViewerUrl</code> のトリガーを削除します。</p>
+<a class="back" href="#top">先頭へ戻る</a>
+</section>
+</main>
+</div>
+<template id="guide-english">
+<a class="skip" href="#content">Skip to content</a>
+<header>
+<div class="brand">SupportStaffJapan Media Hub</div>
+<div class="guide-heading"><h1>User Guide</h1></div>
+<p class="subtitle">To play background music on a Second Life parcel, combine tracks from Google Drive into one MP3. Under “結合済みMP3” (combined MP3), use <strong>“音楽URLをコピー” (Copy music URL)</strong> to get the link for the parcel. To update an existing mix, repeat steps 2–5 in the same source folder.</p>
+<nav><a href="#start">Play background music on a parcel</a> <a href="#trouble">Troubleshooting</a> <a href="#owner-setup">Owner setup and changes</a></nav>
+</header>
+<main id="content">
+<details class="toc" open><summary>Contents</summary>
+<h3>Staff operations</h3>
+<ol><li><a href="#start">Play background music on a parcel</a></li><li><a href="#order">Arrange the tracks</a></li><li><a href="#files">Manage folders and files</a></li><li><a href="#settings">Save and restore playback settings</a></li><li><a href="#viewer">Use the audio and video player</a></li><li><a href="#trouble">Troubleshooting</a></li></ol>
+<h3 class="owner-badge">Owner only</h3>
+<ol><li><a href="#owner-setup">Owner setup and changes</a></li><li><a href="#monitor">Viewer URL changes and availability</a></li></ol></details>
+<section id="start">
+<h2>Play background music on a parcel</h2>
+<ol>
+<li><strong>Sign in.</strong> The seven-day sign-in option is checked by default. Clear it on a shared computer. Choose “Googleでログイン” and use an account in the designated Google Group. Return to the original tab after verification. If the sign-in window does not appear, choose “Googleの確認画面を開く”.</li>
+<li><strong>Choose a source folder.</strong> Open “フォルダー・ファイル管理” (folder and file management). Expand the tree with ▸ and check the folder containing your tracks. Verify its name under “常設BGMの選曲・試聴” (BGM selection and preview). Only MP3s directly in that folder appear.</li>
+<li><strong>Preview and select tracks.</strong> Press “試聴” to listen privately. In the BGM section, check the tracks you want and clear the others. Enabled tracks are initially checked. When you reopen a folder after generating a mix, tracks from the last mix are selected if still available.</li>
+<li><strong>Set the count and order.</strong> Set “曲数” to a whole number from 1 to the number of checked tracks. Set “曲間” to 5–10 seconds of silence between tracks. Choose an order under “並び”. <strong>Only tracks numbered “送出順”</strong> go into the MP3.</li>
+<li><strong>Save the MP3.</strong> Press “この曲順で配信用MP3を生成・更新”. Keep the page open in the same folder during conversion and saving. When the message “○曲を1本のMP3にしました。” appears, check the result under “結合済みMP3”.</li>
+<li><strong>Set the parcel music URL.</strong> Press “音楽URLをコピー”. If automatic copying fails, copy the selected text in “Viewerの土地の音楽URL” manually. A person with parcel permissions can paste the link into the <strong>music URL field</strong> in the Second Life Viewer’s parcel settings. Enable parcel music and listen on site.</li>
+</ol>
+<aside><strong>Updating the mix</strong> · Select the original source folder and generate again. Media Hub updates “BGM送出用／配信用.mp3” inside that folder. All parcels using that URL share the update. If you use a different source folder, register its music URL on the parcel. Anyone with the link can play the generated MP3.</aside>
+<a class="back" href="#top">Back to top</a>
+</section>
+<section id="order">
+<h2>Arrange the tracks</h2>
 <ul>
-<li><strong>Googleログイン設定</strong>　初回はログイン画面の「オーナー初回設定：設定」から開きます。「URLをコピー」で戻り先をコピーし、画面のリンクからGoogleのOAuthクライアントを開いて「承認済みのリダイレクトURI」に登録します。そのクライアントのJSONを選び、保存ボタンを押します。「共有・認証設定を確認」は共有状態を確認するボタンです。登録後の変更はログイン後の「オーナー設定」から行います。</li>
-<li><strong>フォルダー設定（ROOT）</strong>　ログイン後、「オーナー設定」→「フォルダー設定（ROOT）」を開きます。ツリーでメンバーの曲を置く親フォルダーを選び、「このフォルダーを保存」を押します。メンバーはこのフォルダーの中で作業できます。</li>
-<li><strong>視聴URLの変更通知</strong>　「オーナー設定」→「視聴URLの変更通知」で通知を開始・停止できます。</li>
+<li><strong>登録順 (Registration order)</strong> uses the first checked tracks in registration order up to the requested count.</li>
+<li><strong>手動順 (Manual order)</strong> lets you move numbered tracks with ↑ and ↓. Adjust the order last. Changing the selection, count or order mode rebuilds the sequence.</li>
+<li><strong>シャッフル（重複なし） (Shuffle without repeats)</strong> randomly selects the requested number of tracks. “もう一度シャッフル” draws again and may change both the tracks and their order.</li>
 </ul>
-<a class="back" href="#top">先頭へ戻る</a></section></main></div><template id="guide-english"><a class="skip" href="#content">Skip to content</a><header><div class="brand">SupportStaffJapan Media Hub</div><div class="guide-heading"><h1>User Guide</h1></div><p class="subtitle">Prepare a continuous MP3 for background music on a Second Life parcel.</p><nav><a href="#start">Play background music on a parcel</a> <a href="#trouble">Troubleshooting</a> <a href="#owner-setup">Owner setup</a></nav></header><main id="content"><details class="toc" open><summary>Contents</summary><h3>Staff operations</h3><ol><li><a href="#start">Play background music on a parcel</a></li><li><a href="#files">Manage folders and files</a></li><li><a href="#settings">Save and restore your settings</a></li><li><a href="#trouble">Troubleshooting</a></li></ol><h3 class="owner-badge">Owner only</h3><p><a href="#owner-setup">Owner setup</a></p></details>
-<section id="start"><h2>Play background music on a parcel</h2>
-<ol><li>Select “Googleでログイン” and use your group account. On a personal browser you can select the seven-day sign-in option first.</li><li>Open “フォルダー・ファイル管理”. Expand the folder tree and check the folder containing the MP3s. Only its immediate contents appear in the track list.</li><li>Under “常設BGMの選曲・試聴”, press “試聴” to listen privately. Check the tracks you want to include.</li><li>Set the track count and a gap of 5–10 seconds. Choose registration order, manual order (use the arrows), or shuffle without repeats. Check the numbered playback order before generating.</li><li>Press “この曲順で配信用MP3を生成・更新” and keep the page open until saving finishes. Find the result under “結合済みMP3”. The file is saved as BGM送出用／配信用.mp3.</li><li>Press “音楽URLをコピー”. With parcel management permission, paste the link into the parcel music URL field in Second Life. Enable parcel music and listen on site. Anyone with the link can play the file.</li></ol><p>To change the music, adjust your selection and generate again. The same URL serves the updated MP3.</p>
-<a class="back" href="#top">Back to top</a></section>
-<section id="files"><h2>Manage folders and files</h2>
-<p>Open “フォルダー・ファイル管理” and check the current folder name before making changes.</p><ul><li>To create a subfolder, select its parent, enter the new name and press “フォルダーを作成”.</li><li>To upload, select a destination and local MP3 or MP4 files, then press “アップロード”. The BGM track list uses MP3 files.</li><li>Check the files to copy or move, choose “ファイルをコピー” or “ファイルを移動”, select a destination in the tree and confirm.</li><li>To delete, check the files or subfolders, verify their names and press “削除”. Deleted items go to Drive trash.</li><li>Use “一覧を再読込” to refresh the list or “Spreadsheetに再同期” to synchronize the management sheet.</li></ul>
-<a class="back" href="#top">Back to top</a></section>
-<section id="settings"><h2>Save and restore your settings</h2>
-<p>Open “再生設定” and choose “設定JSONをPCに保存” to save your folder selection and playback preferences on your computer. Sign in with the same account and use “PCの設定JSONを読み込む” to restore them. Use “ログアウト” to sign out.</p>
-<a class="back" href="#top">Back to top</a></section>
-<section id="trouble"><h2>Troubleshooting</h2>
-<ul><li>No storage folder: ask the owner to save the root folder, then refresh.</li><li>Missing track: check that the file is an MP3 directly in the selected folder. Select its subfolder if necessary.</li><li>No output file: select tracks, generate the MP3 and wait for saving to finish.</li><li>No sound in the Viewer: check the parcel music field and enable parcel music. Playback support can vary by Viewer.</li></ul>
-<a class="back" href="#top">Back to top</a></section>
-<section id="owner-setup"><h2>Owner setup</h2>
-<ol><li>For initial setup, open “オーナー初回設定：設定” from the sign-in screen. Copy the callback URL and register it as an authorized redirect URI for the web OAuth client using the Google link provided. Select the client JSON and save. The sharing check is a separate action. For later changes use “オーナー設定” after signing in.</li><li>Open “フォルダー設定（ROOT）”, choose the parent folder for staff media from the tree and press “このフォルダーを保存”.</li><li>Use “視聴URLの変更通知” to enable or stop viewing URL change notifications.</li></ol>
-<a class="back" href="#top">Back to top</a></section></main></template></body></html>
+<p>For example, if you check ten tracks and set “曲数” to six, only tracks numbered 1–6 are included. Previewing or selecting tracks leaves the saved mix unchanged.</p>
+<a class="back" href="#top">Back to top</a>
+</section>
+<section id="files">
+<h2>Manage folders and files</h2>
+<p>Use the tree in “フォルダー・ファイル管理” and check the path beside “一覧を再読込”. Checkboxes in the contents list select items for file operations. Use the separate “常設BGMの選曲・試聴” section to choose music.</p>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">Task</th><th scope="col">Steps</th></tr></thead><tbody>
+<tr><th scope="row">Create a folder</th><td>Select its parent, enter a name in “新しいフォルダー名” and press “フォルダーを作成”.</td></tr>
+<tr><th scope="row">Upload</th><td>Choose a destination, select one or more nonempty MP3 or MP4 files under “MP3・MP4” and press “アップロード”. MP4 files can be managed here. The BGM mix accepts MP3 only.</td></tr>
+<tr><th scope="row">Copy or move</th><td>Select files only. Press “ファイルをコピー” or “ファイルを移動”, check a destination and confirm with “コピー” or “移動”. Choose a different folder when moving files.</td></tr>
+<tr><th scope="row">Delete</th><td>Check the files or subfolders, press “削除” and confirm the names. Deleted folders and their contents go to Drive trash.</td></tr>
+<tr><th scope="row">Refresh or sync</th><td>“一覧を再読込” refreshes the display. “Spreadsheetに再同期” updates the management sheet for the selected folder.</td></tr>
+</tbody></table></div>
+<p>Creation and upload controls appear in writable folders. For multiple selections, every item must allow the operation. If processing stops, check the completion count and item name before retrying the remaining items.</p>
+<a class="back" href="#top">Back to top</a>
+</section>
+<section id="settings">
+<h2>Save and restore playback settings</h2>
+<ol>
+<li>Choose “再生設定” → “設定JSONをPCに保存”. This saves your folder selection and your account’s playback order and repeat settings.</li>
+<li>Sign in with the same account. When other operations finish, use “PCの設定JSONを読み込む” to open the saved JSON (up to 32 KB). If the root has changed or the saved folder is inaccessible, your current folder selection stays in place.</li>
+<li>Press “ログアウト” when finished.</li>
+</ol>
+<p>The JSON excludes media, sign-in credentials, BGM track choices, manual sequencing and gaps. Media Hub remembers the previous mix and order separately for each source folder. Check the gap before generating.</p>
+<a class="back" href="#top">Back to top</a>
+</section>
+<section id="viewer">
+<h2>Use the audio and video player</h2>
+<p>Open the viewer URL ending in <code>/exec?view=viewer</code> to play MP3s and MP4s on the current playlist. If playback does not start, press “再生”. Select a title to play it or press “次へ” to advance when two or more items are available.</p>
+<p>“配信中のリストはありません。” means the player has no active items. Check “結合済みMP3” for your saved parcel mix. Use the link from “音楽URLをコピー” for the parcel music field.</p>
+<a class="back" href="#top">Back to top</a>
+</section>
+<section id="trouble">
+<h2>Troubleshooting</h2>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">Problem</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><th scope="row">No media root</th><td>Ask the owner to save “フォルダー設定（ROOT）”, then reopen the page.</td></tr>
+<tr><th scope="row">Missing tracks or output-only folder</th><td>Select the folder that directly contains the source MP3s. “BGM送出用” holds the generated file.</td></tr>
+<tr><th scope="row">Generate button disabled</th><td>Wait for the list to load. Check that “曲数” is at least 1 and no greater than the number of checked tracks. Look for numbered “送出順” entries.</td></tr>
+<tr><th scope="row">“保存済みの配信用MP3はありません。”</th><td>Create a mix in this source folder or select the folder you used previously.</td></tr>
+<tr><th scope="row">Drive authorization requested</th><td>Contact the person who deployed the app. If “GoogleでDriveへの保存を許可する” appears, the deployer can authorize saving with the deployment account, then return and generate again.</td></tr>
+<tr><th scope="row">Another member updated the mix or a source changed</th><td>Press “一覧を再読込”. If the old selection persists, reopen the page. Review the tracks and order before generating again.</td></tr>
+<tr><th scope="row">No sound on the parcel</th><td>Use “配信用.mp3 をGoogle Driveで開く” to check the audio. Compare the parcel music URL with “Viewerの土地の音楽URL” and enable parcel music. Playback can vary by Viewer.</td></tr>
+</tbody></table></div>
+<a class="back" href="#top">Back to top</a>
+</section>
+<section id="owner-setup" class="owner-only"><span class="owner-label">Owner only</span>
+<h2>Owner setup and changes</h2>
+<h3>Google sign-in</h3>
+<ol>
+<li>For initial setup, press “設定” beside “オーナ初回設定” on the sign-in screen. For later changes, sign in and open “オーナー設定” → “Googleログイン設定”.</li>
+<li>Press “URLをコピー” to copy the callback URL ending in <code>/exec?mediaLogin=google</code>. Follow “Google Auth Platform：OAuthクライアントを開く”, open the web client and save the URL as an authorized redirect URI.</li>
+<li>Select that client’s JSON file (up to 32 KB) and press “初回設定を保存” or “再設定を保存”. “共有・認証設定を確認” checks access without saving the JSON. Reconfiguration invalidates the current sign-in. Close settings and sign in again.</li>
+</ol>
+<h3>Media root</h3>
+<ol>
+<li>Open “オーナー設定” → “フォルダー設定（ROOT）”. Browse “マイドライブ”, “共有フォルダー” or “共有ドライブ”. Choose a dedicated folder where the app can list contents and create files. An entire drive cannot be used.</li>
+<li>To create a folder, choose its parent, enter “新しいフォルダー名” and press “フォルダーを作成”. Check the selected name and press “このフォルダーを保存”. Confirm if replacing an existing root.</li>
+<li>Select “保存済みROOTのフォルダー・ファイル管理を開く” to inspect the saved root. Members work within this folder tree.</li>
+</ol>
+<a class="back" href="#top">Back to top</a>
+</section>
+<section id="monitor" class="owner-only"><span class="owner-label">Owner only</span>
+<h2>Viewer URL changes and availability</h2>
+<p>Both features concern the viewer page. They operate independently and do not monitor changes to the parcel MP3 or check audio playback.</p>
+<h3>Notify owners when the viewer URL changes</h3>
+<p>In the deployed app, choose “オーナー設定” → “視聴URLの変更通知” → “通知を有効にする”. The deployment account must own the notification group. Every five minutes, Media Hub compares the viewer URL with the saved address. On a change, it sends both the old and new URLs to <code>ssj-sl-data-manager@googlegroups.com</code> and the group’s owners. To stop these notices, choose “通知を停止” in the same panel.</p>
+<h3>Monitor a specific viewer page</h3>
+<ol>
+<li>In Apps Script, check <code>VIEWER_MONITOR.viewerUrl</code> in <code>ViewerUrlMonitor.gs</code>. The monitor uses a fixed address. Review it whenever the published URL changes.</li>
+<li>Using an account that can list the notification group’s owners, run <code>installViewerUrlMonitor</code> once and authorize it. Look for <code>checkViewerUrl</code> under Triggers. The installer reuses an existing trigger for that function under the same account.</li>
+<li>Every five minutes the monitor requests the page without signing in and checks for HTTP 200 and the expected title. After two consecutive failures, it emails <code>ssj-datamanager@googlegroups.com</code> and that group’s owners. It skips recipients already notified during the same outage and resets after a successful check.</li>
+</ol>
+<p>“通知を停止” only stops URL change notices. To stop the availability monitor, use the installing account to remove the <code>checkViewerUrl</code> trigger in Apps Script.</p>
+<a class="back" href="#top">Back to top</a>
+</section>
+</main>
+</template>
+</body>
+</html>
